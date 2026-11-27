@@ -1,0 +1,18 @@
+# Конфиги и кэш (там могут быть токены и ID заказов!)
+scanner_config.json
+barcode_cache.json
+config.json
+
+# Excel отчеты
+*.xlsx
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# PyInstaller
+build/
+dist/
+*.spec
